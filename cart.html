@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | MujtabaPhullarawan9</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <!-- CHANGED: Logo image -->
+                <span class="logo-icon">
+                    <img src="./images/logo.jpeg" alt="Logo" class="logo-img">
+                </span>
+                <span class="logo-text">Mujtaba<span class="logo-highlight">Phullarawan9</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#collection" class="nav-link">Collection</a></li>
+                <li><a href="index.html#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="policy.html" class="nav-link">Policy</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <a href="cart.html" class="cart-btn active" aria-label="View cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Page -->
+    <div class="cart-page">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h1 class="section-title" style="font-family: var(--font-heading);">
+                    <i class="fas fa-shopping-bag" style="color: var(--primary); margin-right: 10px;"></i>
+                    Shopping Cart
+                </h1>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+
+            <div class="cart-layout" id="cartLayout">
+                <!-- Cart Items -->
+                <div class="cart-items-section" id="cartItemsSection">
+                    <!-- Items rendered by JS -->
+                </div>
+
+                <!-- Checkout Section -->
+                <div class="checkout-section" id="checkoutSection">
+                    <h3><i class="fas fa-receipt" style="color: var(--primary); margin-right: 8px;"></i>Order Summary</h3>
+
+                    <div class="order-summary" id="orderSummary"></div>
+
+                    <h3 style="margin-top: 25px;"><i class="fas fa-user" style="color: var(--primary); margin-right: 8px;"></i>Customer Details</h3>
+                    <form class="checkout-form" id="checkoutForm">
+                        <div class="form-group">
+                            <label for="custName">Full Name *</label>
+                            <input type="text" id="custName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custPhone">Phone Number *</label>
+                            <input type="tel" id="custPhone" placeholder="e.g. 0300-1234567" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custAddress">Full Address *</label>
+                            <textarea id="custAddress" rows="3" placeholder="House #, Street, City, Province" required></textarea>
+                        </div>
+                    </form>
+
+                    <h3 style="margin-top: 25px;"><i class="fas fa-credit-card" style="color: var(--primary); margin-right: 8px;"></i>Payment Method</h3>
+                    <div class="payment-methods" id="paymentMethods">
+                        <label class="payment-option selected" onclick="selectPayment(this)">
+                            <input type="radio" name="payment" value="cod" checked>
+                            <div class="payment-radio"></div>
+                            <div class="payment-logo cod"><i class="fas fa-money-bill-wave"></i></div>
+                            <span class="payment-name">Cash on Delivery</span>
+                        </label>
+                        <label class="payment-option" onclick="selectPayment(this)">
+                            <input type="radio" name="payment" value="jazzcash">
+                            <div class="payment-radio"></div>
+                            <div class="payment-logo jazz"><i class="fas fa-mobile-alt"></i></div>
+                            <span class="payment-name">JazzCash</span>
+                        </label>
+                        <label class="payment-option" onclick="selectPayment(this)">
+                            <input type="radio" name="payment" value="easypaisa">
+                            <div class="payment-radio"></div>
+                            <div class="payment-logo easy"><i class="fas fa-mobile-alt"></i></div>
+                            <span class="payment-name">EasyPaisa</span>
+                        </label>
+                        <label class="payment-option" onclick="selectPayment(this)">
+                            <input type="radio" name="payment" value="card">
+                            <div class="payment-radio"></div>
+                            <div class="payment-logo card"><i class="fas fa-credit-card"></i></div>
+                            <span class="payment-name">Debit / Credit Card</span>
+                        </label>
+                    </div>
+
+                    <div class="checkout-actions">
+                        <button class="btn-whatsapp" onclick="confirmViaWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Confirm via WhatsApp</span>
+                        </button>
+                        <a href="index.html#collection" class="btn-continue">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Continue Shopping</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-bottom" style="padding: 20px 0;">
+                <p>&copy; 2025 MujtabaPhullarawan9. All Rights Reserved.</p>
+                <p class="designer">Designed by <strong>Akmal Nawaz</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        /* ============================================
+           CART PAGE FUNCTIONALITY
+           CHANGED: Updated fallback images to use
+           the actual product image paths so cart
+           items display the correct product photos
+           ============================================ */
+
+        // CHANGED: Fallback images now use actual product image paths
+        var cartImageMap = {
+            suroor: './images/Product Suroor.jpeg',
+            aurum: './images/Product Aurum.jpeg',
+            seerat: './images/Seceert product.jpeg'
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            renderCartPage();
+            initCartTheme();
+            initCartNavbar();
+        });
+
+        function initCartTheme() {
+            var themeToggle = document.getElementById('themeToggle');
+            var themeIcon = document.getElementById('themeIcon');
+            var savedTheme = localStorage.getItem('mp9-theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            if (themeIcon) {
+                themeIcon.className = savedTheme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            if (themeToggle) {
+                themeToggle.addEventListener('click', function() {
+                    var current = document.documentElement.getAttribute('data-theme');
+                    var next = current === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', next);
+                    localStorage.setItem('mp9-theme', next);
+                    if (themeIcon) themeIcon.className = next === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+                });
+            }
+        }
+
+        function initCartNavbar() {
+            var hamburger = document.getElementById('hamburger');
+            var navMenu = document.getElementById('navMenu');
+            if (hamburger && navMenu) {
+                hamburger.addEventListener('click', function() {
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+                document.querySelectorAll('.nav-link').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                    });
+                });
+            }
+        }
+
+        function renderCartPage() {
+            var cart = getCart();
+            var cartItemsSection = document.getElementById('cartItemsSection');
+            var checkoutSection = document.getElementById('checkoutSection');
+            var cartCount = document.getElementById('cartCount');
+
+            var totalItems = cart.reduce(function(sum, item) { return sum + item.quantity; }, 0);
+            if (cartCount) cartCount.textContent = totalItems;
+
+            if (cart.length === 0) {
+                cartItemsSection.innerHTML =
+                    '<div class="cart-empty">' +
+                        '<i class="fas fa-shopping-bag"></i>' +
+                        '<h3>Your Cart is Empty</h3>' +
+                        '<p>Looks like you haven\'t added any perfumes yet.</p>' +
+                        '<a href="index.html#collection" class="btn btn-primary">' +
+                            '<span>Browse Collection</span>' +
+                            '<i class="fas fa-arrow-right"></i>' +
+                        '</a>' +
+                    '</div>';
+                checkoutSection.style.display = 'none';
+                return;
+            }
+
+            checkoutSection.style.display = 'block';
+
+            var itemsHTML = '';
+            cart.forEach(function(item) {
+                // CHANGED: Use cartImageMap for reliable image display
+                // Falls back to the stored image path if id not in map
+                var displayImage = cartImageMap[item.id] || item.image;
+
+                itemsHTML +=
+                    '<div class="cart-item" data-id="' + item.id + '">' +
+                        '<div class="cart-item-image">' +
+                            '<img src="' + displayImage + '" alt="' + item.name + '">' +
+                        '</div>' +
+                        '<div class="cart-item-details">' +
+                            '<h4>' + item.name + '</h4>' +
+                            '<span class="item-price">PKR ' + item.price.toLocaleString() + '</span>' +
+                        '</div>' +
+                        '<div class="quantity-controls">' +
+                            '<button class="qty-btn" onclick="changeQuantity(\'' + item.id + '\', -1)">−</button>' +
+                            '<span class="qty-display">' + item.quantity + '</span>' +
+                            '<button class="qty-btn" onclick="changeQuantity(\'' + item.id + '\', 1)">+</button>' +
+                        '</div>' +
+                        '<button class="cart-item-remove" onclick="removeItem(\'' + item.id + '\')" title="Remove">' +
+                            '<i class="fas fa-trash-alt"></i>' +
+                        '</button>' +
+                    '</div>';
+            });
+
+            cartItemsSection.innerHTML = itemsHTML;
+            renderOrderSummary(cart);
+        }
+
+        function renderOrderSummary(cart) {
+            var summaryEl = document.getElementById('orderSummary');
+            if (!summaryEl) return;
+
+            var subtotal = 0;
+            var summaryHTML = '';
+
+            cart.forEach(function(item) {
+                var itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                summaryHTML +=
+                    '<div class="summary-row">' +
+                        '<span>' + item.name + ' × ' + item.quantity + '</span>' +
+                        '<span>PKR ' + itemTotal.toLocaleString() + '</span>' +
+                    '</div>';
+            });
+
+            summaryHTML +=
+                '<div class="summary-row">' +
+                    '<span>Shipping</span>' +
+                    '<span style="color: var(--success);">FREE</span>' +
+                '</div>' +
+                '<div class="summary-row total">' +
+                    '<span>Total</span>' +
+                    '<span>PKR ' + subtotal.toLocaleString() + '</span>' +
+                '</div>';
+
+            summaryEl.innerHTML = summaryHTML;
+        }
+
+        function changeQuantity(id, change) {
+            var cart = getCart();
+            var item = cart.find(function(i) { return i.id === id; });
+
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    cart = cart.filter(function(i) { return i.id !== id; });
+                }
+                saveCart(cart);
+                renderCartPage();
+            }
+        }
+
+        function removeItem(id) {
+            var cart = getCart().filter(function(i) { return i.id !== id; });
+            saveCart(cart);
+            renderCartPage();
+            showToast('success', 'Removed', 'Item removed from cart.');
+        }
+
+        function selectPayment(element) {
+            document.querySelectorAll('.payment-option').forEach(function(opt) {
+                opt.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            element.querySelector('input[type="radio"]').checked = true;
+        }
+
+        function confirmViaWhatsApp() {
+            var cart = getCart();
+            if (cart.length === 0) {
+                showToast('error', 'Cart Empty', 'Please add items before ordering.');
+                return;
+            }
+
+            var name = document.getElementById('custName').value.trim();
+            var phone = document.getElementById('custPhone').value.trim();
+            var address = document.getElementById('custAddress').value.trim();
+
+            if (!name) {
+                showToast('error', 'Name Required', 'Please enter your full name.');
+                document.getElementById('custName').focus();
+                return;
+            }
+            if (!phone) {
+                showToast('error', 'Phone Required', 'Please enter your phone number.');
+                document.getElementById('custPhone').focus();
+                return;
+            }
+            if (!address) {
+                showToast('error', 'Address Required', 'Please enter your full address.');
+                document.getElementById('custAddress').focus();
+                return;
+            }
+
+            var selectedPayment = document.querySelector('input[name="payment"]:checked');
+            var paymentMethod = selectedPayment ? selectedPayment.value : 'cod';
+
+            var paymentNames = {
+                cod: 'Cash on Delivery',
+                jazzcash: 'JazzCash',
+                easypaisa: 'EasyPaisa',
+                card: 'Debit/Credit Card'
+            };
+
+            var total = 0;
+            var orderItems = '';
+
+            cart.forEach(function(item) {
+                var itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                orderItems += '• ' + item.name + ' × ' + item.quantity + ' = PKR ' + itemTotal.toLocaleString() + '\n';
+            });
+
+            var message =
+                '🛍️ *NEW ORDER - MujtabaPhullarawan9*\n\n' +
+                '📦 *Order Details:*\n' + orderItems + '\n' +
+                '💰 *Total: PKR ' + total.toLocaleString() + '*\n' +
+                '🚚 *Shipping: FREE*\n\n' +
+                '👤 *Customer Details:*\n' +
+                'Name: ' + name + '\n' +
+                'Phone: ' + phone + '\n' +
+                'Address: ' + address + '\n\n' +
+                '💳 *Payment: ' + paymentNames[paymentMethod] + '*\n\n' +
+                'Thank you for ordering! 🌸';
+
+            var encoded = encodeURIComponent(message);
+            var whatsappURL = 'https://wa.me/923046331949?text=' + encoded;
+
+            window.open(whatsappURL, '_blank');
+        }
+
+        function getCart() {
+            try {
+                return JSON.parse(localStorage.getItem('mp9-cart')) || [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveCart(cart) {
+            localStorage.setItem('mp9-cart', JSON.stringify(cart));
+        }
+
+        function showToast(type, title, message) {
+            var container = document.getElementById('toastContainer');
+            if (!container) return;
+            var toast = document.createElement('div');
+            toast.className = 'toast ' + type;
+            var iconClass = type === 'success' ? 'fas fa-check-circle' : 'fas fa-exclamation-circle';
+            toast.innerHTML =
+                '<div class="toast-icon"><i class="' + iconClass + '"></i></div>' +
+                '<div class="toast-message"><strong>' + title + '</strong><span>' + message + '</span></div>' +
+                '<button class="toast-close" onclick="this.closest(\'.toast\').remove()"><i class="fas fa-times"></i></button>';
+            container.appendChild(toast);
+            setTimeout(function() {
+                if (toast.parentElement) {
+                    toast.classList.add('removing');
+                    setTimeout(function() { if (toast.parentElement) toast.remove(); }, 400);
+                }
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

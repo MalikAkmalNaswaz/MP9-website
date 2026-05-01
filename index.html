@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MujtabaPhullarawan9 - Premium Luxury Perfumes. Discover Suroor, Aurum & Seerat.">
+    <title>MujtabaPhullarawan9 | Luxury Perfumes</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="perfume-bottle-loader">
+                <div class="bottle"></div>
+                <div class="spray"></div>
+            </div>
+            <h2 class="preloader-brand">MujtabaPhullarawan9</h2>
+            <p class="preloader-tagline">Loading Luxury...</p>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <!-- CHANGED: Logo image instead of icon -->
+                <span class="logo-icon">
+                    <img src="./images/logo.jpeg" alt="Logo" class="logo-img">
+                </span>
+                <span class="logo-text">Mujtaba<span class="logo-highlight">Phullarawan9</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#collection" class="nav-link" data-section="collection">Collection</a></li>
+                <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+                <li><a href="#faq" class="nav-link" data-section="faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="policy.html" class="nav-link">Policy</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <a href="cart.html" class="cart-btn" aria-label="View cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container" id="sliderContainer">
+            <!-- Slide 1 - Suroor -->
+            <div class="slide active" data-index="0">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #1a0a2e 0%, #2d1b69 30%, #0d0d0d 100%);"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-subtitle animate-text">Exclusive Collection</span>
+                        <h1 class="slide-title animate-text">SUROOR</h1>
+                        <p class="slide-tagline animate-text">An intoxicating blend of mystery and elegance</p>
+                        <div class="slide-price animate-text">
+                            <span class="original-price">PKR 8,500</span>
+                            <span class="discount-price">PKR 5,999</span>
+                        </div>
+                        <a href="#collection" class="btn btn-primary slide-btn animate-text">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="image-glow"></div>
+                        <!-- CHANGED: Suroor slider image -->
+                        <img src="./images/Slider Suroor.jpeg" alt="Suroor Perfume" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 - Aurum -->
+            <div class="slide" data-index="1">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #1a1a0a 0%, #4a3f0a 30%, #0d0d0d 100%);"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-subtitle animate-text">For Men</span>
+                        <h1 class="slide-title animate-text">AURUM</h1>
+                        <p class="slide-tagline animate-text">Bold sophistication crafted for the modern man</p>
+                        <div class="slide-price animate-text">
+                            <span class="original-price">PKR 9,000</span>
+                            <span class="discount-price">PKR 6,499</span>
+                        </div>
+                        <a href="#collection" class="btn btn-primary slide-btn animate-text">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="image-glow" style="background: radial-gradient(circle, rgba(212, 175, 55, 0.3) 0%, transparent 70%);"></div>
+                        <!-- CHANGED: Aurum slider image -->
+                        <img src="./images/Slider Aurum.jpeg" alt="Aurum Perfume for Men" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 - Seerat -->
+            <div class="slide" data-index="2">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #2a0a1a 0%, #6b1d4a 30%, #0d0d0d 100%);"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-subtitle animate-text">For Women</span>
+                        <h1 class="slide-title animate-text">SEERAT</h1>
+                        <p class="slide-tagline animate-text">Graceful femininity captured in every single drop</p>
+                        <div class="slide-price animate-text">
+                            <span class="original-price">PKR 8,000</span>
+                            <span class="discount-price">PKR 5,499</span>
+                        </div>
+                        <a href="#collection" class="btn btn-primary slide-btn animate-text">
+                            <span>Shop Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="image-glow" style="background: radial-gradient(circle, rgba(219, 112, 147, 0.3) 0%, transparent 70%);"></div>
+                        <!-- CHANGED: Seerat slider image -->
+                        <img src="./images/Slider Sereat .jpeg" alt="Seerat Perfume for Women" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prevSlide" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" id="nextSlide" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header scroll-animate" data-animation="fade-up">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">About Us</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="about-image scroll-animate" data-animation="slide-right">
+                    <div class="image-wrapper">
+                        <!-- CHANGED: About section uses logo image -->
+                        <img src="./images/about.png" alt="About MujtabaPhullarawan9" loading="lazy">
+                        <div class="image-border"></div>
+                        <div class="experience-badge">
+                            <span class="exp-number">1+</span>
+                            <span class="exp-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text scroll-animate" data-animation="slide-left">
+                    <h3>Crafting Luxury Fragrances Since 2020</h3>
+                    <p class="about-description">
+                        At <strong>MujtabaPhullarawan9</strong>, we believe every fragrance tells a story. 
+                        Our master perfumers blend the finest ingredients sourced from around the globe 
+                        to create scents that captivate, inspire, and leave an unforgettable impression.
+                    </p>
+                    <p class="about-description">
+                        Each bottle is a masterpiece — meticulously crafted with passion, precision, 
+                        and an unwavering commitment to quality. From the mysterious depth of <em>Suroor</em> 
+                        to the bold elegance of <em>Aurum</em> and the graceful allure of <em>Seerat</em>, 
+                        our collection embodies the essence of true luxury.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                            <div class="feature-info">
+                                <h4>Natural Ingredients</h4>
+                                <p>Premium oils & essences</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                            <div class="feature-info">
+                                <h4>Long Lasting</h4>
+                                <p>12+ hours of fragrance</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-award"></i></div>
+                            <div class="feature-info">
+                                <h4>Award Winning</h4>
+                                <p>Recognized excellence</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                            <div class="feature-info">
+                                <h4>Free Delivery</h4>
+                                <p>All across Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#collection" class="btn btn-primary">
+                        <span>Explore Collection</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection-section" id="collection">
+        <div class="container">
+            <div class="section-header scroll-animate" data-animation="fade-up">
+                <span class="section-subtitle">Our Signature</span>
+                <h2 class="section-title">The Collection</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="section-description">Discover our three signature fragrances, each crafted to perfection</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 - Suroor -->
+                <div class="product-card scroll-animate" data-animation="zoom-in" data-delay="0">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image-wrapper">
+                        <!-- CHANGED: Suroor product image -->
+                        <img src="./images/Product Suroor.jpeg" alt="Suroor Perfume" class="product-image" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn" onclick="quickView('suroor')">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Suroor</h3>
+                        <p class="product-description">Mysterious enchanting fragrance with deep rich oriental notes</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="original-price">PKR 8,500</span>
+                            <span class="discount-price">PKR 5,999</span>
+                            <span class="save-badge">Save 29%</span>
+                        </div>
+                        <!-- CHANGED: Product image path passed to addToCart -->
+                        <button class="add-to-cart-btn" onclick="addToCart('suroor', 'Suroor', 5999, './images/Product Suroor.jpeg')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Aurum -->
+                <div class="product-card scroll-animate" data-animation="zoom-in" data-delay="200">
+                    <div class="product-badge gold">For Men</div>
+                    <div class="product-image-wrapper">
+                        <!-- CHANGED: Aurum product image -->
+                        <img src="./images/Product Aurum.jpeg" alt="Aurum Perfume for Men" class="product-image" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn" onclick="quickView('aurum')">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Aurum</h3>
+                        <p class="product-description">Bold sophisticated masculine scent for the modern man</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="original-price">PKR 9,000</span>
+                            <span class="discount-price">PKR 6,499</span>
+                            <span class="save-badge">Save 28%</span>
+                        </div>
+                        <!-- CHANGED: Product image path passed to addToCart -->
+                        <button class="add-to-cart-btn" onclick="addToCart('aurum', 'Aurum', 6499, './images/Product Aurum.jpeg')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Seerat -->
+                <div class="product-card scroll-animate" data-animation="zoom-in" data-delay="400">
+                    <div class="product-badge pink">For Women</div>
+                    <div class="product-image-wrapper">
+                        <!-- CHANGED: Seerat product image -->
+                        <img src="./images/Seceert product.jpeg" alt="Seerat Perfume for Women" class="product-image" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn" onclick="quickView('seerat')">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Seerat</h3>
+                        <p class="product-description">Graceful feminine elegance captured in every precious drop</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="original-price">PKR 8,000</span>
+                            <span class="discount-price">PKR 5,499</span>
+                            <span class="save-badge">Save 31%</span>
+                        </div>
+                        <!-- CHANGED: Product image path passed to addToCart -->
+                        <button class="add-to-cart-btn" onclick="addToCart('seerat', 'Seerat', 5499, './images/Seceert product.jpeg')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header scroll-animate" data-animation="fade-up">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card scroll-animate" data-animation="fade-up" data-delay="0">
+                    <div class="review-quote"><i class="fas fa-quote-left"></i></div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Suroor is absolutely magical! The scent lasts all day and I constantly receive compliments. Best perfume I've ever purchased in Pakistan. Truly a masterpiece!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <span>AN</span>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Akmal Nawaz</h4>
+                            <span class="reviewer-title">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card scroll-animate" data-animation="fade-up" data-delay="150">
+                    <div class="review-quote"><i class="fas fa-quote-left"></i></div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Aurum defines masculinity perfectly. The golden bottle looks premium and the fragrance is unmatched. My go-to scent for every occasion. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">
+                            <span>MH</span>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Muhammad Hassan</h4>
+                            <span class="reviewer-title">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card scroll-animate" data-animation="fade-up" data-delay="300">
+                    <div class="review-quote"><i class="fas fa-quote-left"></i></div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Seerat is the most beautiful feminine fragrance I've ever worn. It's elegant, long-lasting, and makes me feel confident. The packaging is absolutely stunning!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar pink">
+                            <span>AS</span>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Ayesha Saleem</h4>
+                            <span class="reviewer-title">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card scroll-animate" data-animation="fade-up" data-delay="450">
+                    <div class="review-quote"><i class="fas fa-quote-left"></i></div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Ordered all three fragrances and each one is a gem! The quality rivals international brands at half the price. Fast delivery across Pakistan. Will buy again!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar gold">
+                            <span>AJ</span>
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Ali Jutt</h4>
+                            <span class="reviewer-title">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header scroll-animate" data-animation="fade-up">
+                <span class="section-subtitle">Help Center</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            <div class="faq-container scroll-animate" data-animation="fade-up">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How long do your perfumes last?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our luxury perfumes are crafted with premium concentrated oils, ensuring a long-lasting fragrance experience of 12+ hours. Suroor and Aurum are Eau de Parfum concentration, providing exceptional longevity throughout your day and evening.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Do you offer Cash on Delivery?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer Cash on Delivery (COD) across all cities in Pakistan. You can also pay via JazzCash, EasyPaisa, or Debit/Credit Card for a seamless checkout experience.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What is your delivery time?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We deliver within 2-4 business days across Pakistan. Major cities like Lahore, Karachi, and Islamabad typically receive orders within 1-2 days. Free shipping is available on all orders!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Are your perfumes original and authentic?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! All MujtabaPhullarawan9 perfumes are 100% original and crafted in-house using premium imported ingredients. Each bottle comes with authenticity verification and quality assurance guarantee.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I return or exchange a product?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept returns within 7 days of delivery for unopened/sealed products. If you receive a damaged or incorrect item, we'll gladly replace it free of charge. Contact us via WhatsApp for quick resolution.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Which perfume is best for gifting?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All three are perfect gifts! Suroor is ideal for anyone who loves mysterious scents, Aurum is the ultimate gift for men, and Seerat is a beautiful choice for women. We offer premium gift packaging upon request.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header scroll-animate" data-animation="fade-up">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i class="fas fa-diamond"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info scroll-animate" data-animation="slide-right">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4>Visit Us</h4>
+                            <p>Salahudin Orange Line Station,Rasheed Park,Scheme Mor,Multan Road,Lahore,Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4>Call Us</h4>
+                            <p>+92 300 1718949</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-detail">
+                            <h4>Email Us</h4>
+                            <p>mp9perfumes@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="contact-detail">
+                            <h4>WhatsApp</h4>
+                            <p>+92 300 1718949</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper scroll-animate" data-animation="slide-left">
+                    <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text" id="contactName" name="name" placeholder="Enter your full name" required>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="Enter your email" required>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="order">Order Inquiry</option>
+                                <option value="product">Product Information</option>
+                                <option value="return">Return/Exchange</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary contact-submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C360,100 720,0 1080,50 C1260,75 1380,30 1440,40 L1440,0 L0,0 Z" fill="var(--bg-primary)"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <!-- CHANGED: Footer logo image -->
+                        <img src="./images/logo.jpeg" alt="Logo" class="footer-logo-img">
+                        <span>Mujtaba<span class="logo-highlight">Phullarawan9</span></span>
+                    </a>
+                    <p class="footer-description">Crafting luxury fragrances that tell your unique story. Premium perfumes made with passion and excellence.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for exclusive offers and new launches.</p>
+                    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MujtabaPhullarawan9. All Rights Reserved.</p>
+                <p class="designer">Designed by <strong>Akmal Nawaz</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
